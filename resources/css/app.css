@@ -1,0 +1,29 @@
+/* resources/css/app.css */
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+/* Tailwind nếu bạn vẫn muốn giữ (tuỳ chọn) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fix cho navbar Apple trong suốt */
+.navbar-main {
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+/* Admin sidebar đẹp */
+.sidebar {
+    transition: all 0.3s;
+}
+.nav-link.active {
+    background: #2d2d2f !important;
+    color: white !important;
+}
+
+/* Card thống kê admin */
+.card.bg-primary { background: linear-gradient(135deg, #007bff, #0056b3) !important; }
+.card.bg-success { background: linear-gradient(135deg, #28a745, #1e7e34) !important; }
+.card.bg-info    { background: linear-gradient(135deg, #17a2b8, #117a8b) !important; }
+.card.bg-warning { background: linear-gradient(135deg, #ffc107, #e0a800) !important; }

@@ -1,0 +1,31 @@
+[
+  {
+    "category": "iPhone",
+    "products": [
+      {"name": "iPhone 16 Pro Max", "price": 34990000, "sale_price": 32990000, "stock": 50},
+      {"name": "iPhone 16 Pro", "price": 29990000, "sale_price": 28990000, "stock": 30},
+      {"name": "iPhone 16", "price": 24990000, "sale_price": 22990000, "stock": 100}
+    ]
+  },
+  {
+    "category": "iPad",
+    "products": [
+      {"name": "iPad Pro 13 inch M4", "price": 35990000, "sale_price": 34990000, "stock": 20},
+      {"name": "iPad Air 11 inch", "price": 16990000, "sale_price": null, "stock": 40}
+    ]
+  },
+  {
+    "category": "AirPods",
+    "products": [
+      {"name": "AirPods Pro 2", "price": 6290000, "sale_price": 5490000, "stock": 200},
+      {"name": "AirPods 4 ANC", "price": 4290000, "sale_price": 3990000, "stock": 150}
+    ]
+  },
+  {
+    "category": "Phụ kiện",
+    "products": [
+      {"name": "Sạc MagSafe 25W", "price": 1290000, "sale_price": null, "stock": 300},
+      {"name": "Ốp lưng iPhone 16 Pro Silicone", "price": 1490000, "sale_price": 1190000, "stock": 500}
+    ]
+  }
+]
